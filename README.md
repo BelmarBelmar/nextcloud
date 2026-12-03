@@ -1,2 +1,2 @@
 # nextcloud
-Nextcloud for testing iwaju OIDC service
+Nextcloud for testing iwaju-auth OIDC service
